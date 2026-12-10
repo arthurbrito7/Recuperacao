@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sport Club Corinthians Paulista</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="marca">
+            <h1>Corinthians Paulista</h1>
+            <p>O Time do Povo — Todo Poderoso Timão</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#conquistas">Conquistas</a></li>
+                <li><a href="#seja-socio">Seja Sócio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio">
+            <h2>Início</h2>
+            <p class="destaque">
+                Bem-vindo ao site do Sport Club Corinthians Paulista. Aqui você acompanha
+                a história, as conquistas e tudo sobre o Timão do Parque São Jorge.
+            </p>
+
+            <div class="carrossel">
+                <button class="carrossel-seta" type="button" onclick="moverCarrossel(-1)" aria-label="Foto anterior">&larr;</button>
+
+                <div class="carrossel-janela">
+                    <div class="carrossel-pista">
+                        <img class="carrossel-imagem" src="https://static.corinthians.com.br/uploads/17665226959854d7afce413aa13cd0a1d39d0bcec5.jpg" alt="Imagem do Corinthians">
+                        <img class="carrossel-imagem" src="https://storage.googleapis.com/bucket.timesbrasil.com.br/sites/2026/11/658c4af2-corinthians-708x416.webp" alt="Jogadores do Corinthians">
+                        <img class="carrossel-imagem" src="https://conteudo.imguol.com.br/c/esporte/80/2026/11/19/jogadores-do-corinthians-comemoram-gol-contra-o-botafogo-pelo-brasileirao-1795062907799_v2_900x506.jpg" alt="Jogadores do Corinthians comemoram gol contra o Botafogo">
+                    </div>
+                </div>
+
+                <button class="carrossel-seta" type="button" onclick="moverCarrossel(1)" aria-label="Próxima foto">&rarr;</button>
+            </div>
+        </section>
+
+        <section id="conquistas">
+            <h2>Conquistas</h2>
+            <p class="destaque">Os principais títulos que marcaram a história do Timão.</p>
+
+            <div class="linha-do-tempo">
+                <div class="marco">
+                    <span class="marco-ano">1914</span>
+                    <h3>Campeonato Paulista</h3>
+                    <p>O primeiro título estadual do Corinthians.</p>
+                </div>
+
+                <div class="marco">
+                    <span class="marco-ano">1990</span>
+                    <h3>Campeonato Brasileiro</h3>
+                    <p>O primeiro título nacional do Timão.</p>
+                </div>
+
+                <div class="marco">
+                    <span class="marco-ano">1995</span>
+                    <h3>Copa do Brasil</h3>
+                    <p>A primeira Copa do Brasil conquistada pelo clube.</p>
+                </div>
+
+                <div class="marco">
+                    <span class="marco-ano">2000</span>
+                    <h3>Campeonato Mundial de Clubes da FIFA</h3>
+                    <p>O primeiro título mundial do Corinthians.</p>
+                </div>
+
+                <div class="marco">
+                    <span class="marco-ano">2012</span>
+                    <h3>Copa Libertadores e Mundial de Clubes</h3>
+                    <p>Conquista inédita da Libertadores da América e o segundo título mundial.</p>
+                </div>
+
+                <div class="marco">
+                    <span class="marco-ano">2017</span>
+                    <h3>Campeonato Brasileiro</h3>
+                    <p>Mais um Brasileirão para a galeria de troféus.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="seja-socio">
+            <h2>Seja Sócio</h2>
+            <p class="destaque">
+              Torça pelo Timão de perto! Torne-se sócio do clube e aproveite benefícios exclusivos.
+            </p>
+            
+            <button id="btn-abrir" class="botao-cadastrar" type="button" onclick="abrirCadastro()">
+              Cadastrar
+            </button>
+          
+            <form id="cadastro-socio" class="oculto">
+              <label for="nome-socio">Nome</label>
+              <input type="text" id="nome-socio" name="nome" placeholder="Seu nome" required>
+          
+              <label for="email-socio">E-mail</label>
+              <input type="email" id="email-socio" name="email" placeholder="seu@email.com" required>
+          
+              <button type="submit" class="botao-enviar">Confirmar Cadastro</button>
+            </form>
+          </section>
+          
+
+        <section id="contato">
+            <h2>Contato</h2>
+
+            <div class="contato-grade">
+                <form class="formulario-contato" onsubmit="event.preventDefault()">
+                    <h3>Fale com o Timão</h3>
+
+                    <label for="nome-contato">Nome</label>
+                    <input type="text" id="nome-contato" name="nome">
+
+                    <label for="email-contato">E-mail</label>
+                    <input type="email" id="email-contato" name="email">
+
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="5"></textarea>
+
+                    <button type="submit">Enviar</button>
+                </form>
+
+                <div class="mapa">
+                    <h3>Nosso endereço</h3>
+                    <address>
+                        Arena Corinthians (Neo Química Arena)<br>
+                        Av. Miguel Ignácio Curi, 111 - Vila Carmosina<br>
+                        São Paulo - SP
+                    </address>
+                    <iframe
+                        src="https://maps.google.com/maps?q=Arena+Corinthians,+Sao+Paulo&amp;output=embed"
+                        title="Mapa da Arena Corinthians"
+                        width="100%"
+                        height="350"
+                        loading="lazy"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <small>&copy; 2026 Sport Club Corinthians Paulista - Todos os direitos reservados.</small>
+    </footer>
+
+    <script>
+        // Carrossel da seção INÍCIO.
+        // Controla a foto que está sendo exibida (0, 1 ou 2).
+        let indiceCarrossel = 0;
+
+        // direcao: -1 para a foto anterior e 1 para a próxima foto.
+        function moverCarrossel(direcao) {
+            // Implemente aqui a lógica para avançar ou recuar as fotos do carrossel.
+        }
+
+        // Elemento oculto da seção SEJA SÓCIO.
+        function abrirCadastro() {
+            const formulario = document.getElementById("cadastro-socio");
+            formulario.classList.toggle("oculto");
+            // Implemente aqui a lógica para exibir o elemento oculto (#cadastro-socio).
+        }
+
+       // Menu: rolagem suave até a seção correspondente.
+const itensMenu = document.querySelectorAll('nav a');
+
+itensMenu.forEach(function (item) {
+    item.addEventListener('click', function (evento) {
+        const alvoId = item.getAttribute('href');
+        
+        if (alvoId && alvoId.startsWith('#')) {
+            evento.preventDefault();
+            const secaoAlvo = document.querySelector(alvoId);
+            
+            if (secaoAlvo) {
+                secaoAlvo.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        }
+    });
+});
+
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>
